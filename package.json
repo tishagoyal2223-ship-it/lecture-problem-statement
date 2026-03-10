@@ -1,0 +1,32 @@
+{
+  "name": "lecture-problem-statement",
+  "version": "1.0.0",
+  "description": "A React application that allows users to search products by name and filter by category with real-time updates.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tishagoyal2223-ship-it/lecture-problem-statement.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/tishagoyal2223-ship-it/lecture-problem-statement/issues"
+  },
+  "homepage": "https://github.com/tishagoyal2223-ship-it/lecture-problem-statement#readme",
+  "dependencies": {
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.4",
+    "vite": "^7.3.1"
+  }
+}
